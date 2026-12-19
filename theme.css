@@ -1,0 +1,37 @@
+:root {
+  /* Colors */
+  --bg-color: #ffffff;
+  --grey: #e4e4e4;
+  --border-color: #e6e6e6;
+
+  --text-primary: #111111;
+  --text-muted: #52525b;
+
+  --blue-primary: #1d4ed8;
+  --blue-hover: #4a68cc;
+
+  --shadow-color: rgba(0, 0, 0, 0.192);
+
+  /* Typography */
+  --font-heading: "Source Serif 4", Georgia, serif;
+  --font-body: "Google Sans Flex", "Google Sans", system-ui, sans-serif;
+
+  /* Layout & UI */
+  --transition: 150ms ease;
+}
+
+button{
+  padding: 20px 50px;
+  margin: 100px 200px;
+  font-family: var(--font-body);
+  font-size: 20px;
+  /*border: 8px solid var(--border-color);*/
+  border-radius: 15px;
+  background-color: var(--blue-primary);
+  color: white;
+  box-shadow: 0 5px 15px 5px var(--shadow-color);
+}
+
+button:hover{
+  background-color: var(--blue-hover);
+}
