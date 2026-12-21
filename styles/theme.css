@@ -1,3 +1,6 @@
+@import url('https://fonts.googleapis.com/css2?family=Source+Serif+4:wght@400;600;700&family=Google+Sans+Flex:wght@400;500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
 :root {
   /* Colors */
   --bg-color: #ffffff;
@@ -15,23 +18,9 @@
   /* Typography */
   --font-heading: "Source Serif 4", Georgia, serif;
   --font-body: "Google Sans Flex", "Google Sans", system-ui, sans-serif;
+  --font-brand : 'Pacifico', cursive;
 
   /* Layout & UI */
   --transition: 150ms ease;
 }
 
-button{
-  padding: 20px 50px;
-  margin: 100px 200px;
-  font-family: var(--font-body);
-  font-size: 20px;
-  /*border: 8px solid var(--border-color);*/
-  border-radius: 15px;
-  background-color: var(--blue-primary);
-  color: white;
-  box-shadow: 0 5px 15px 5px var(--shadow-color);
-}
-
-button:hover{
-  background-color: var(--blue-hover);
-}

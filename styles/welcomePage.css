@@ -1,0 +1,62 @@
+@import url("theme.css");
+
+.attraction-texts{
+  margin-top: 300px;
+  margin-left: 500px;
+}
+
+.attraction{
+  font-family: var(--font-brand);
+  font-size: 60px;
+  display: inline-block;
+}
+
+.first-expression{
+  color: black;
+}
+
+.second-expression{
+  color: var(--blue-primary);
+}
+
+.access-bars{
+  margin-left: 400px;
+  display: inline-block;
+  font-family: var(--font-heading);
+}
+
+.login-bar a{
+  color: white;
+}
+
+.sign-up-bar a{
+  color: black;
+}
+
+.bar{
+  width: 1000px;
+  padding: 20px 50px;
+  font-size: 30px;
+  display: inline-block;
+  text-align: center;
+  margin-top: 50px;
+  cursor: pointer;
+  transition: box-shadow var(--transition);
+}
+
+.bar:hover{
+  box-shadow: 0px 0px 10px var(--shadow-color);
+}
+
+.login-bar{
+  background-color: black;
+  border: 2px solid var(--border-color);
+  border-radius: 10px;
+  color: white;
+  margin-top: 100px;
+}
+
+.sign-up-bar{
+  border: 2px solid black;
+  border-radius: 5px;
+}
