@@ -1,0 +1,58 @@
+@import url("theme.css");
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+.header-div{
+  font-family: var(--font-brand); 
+  font-size: 20px;
+}
+
+header{
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  height: 50px;
+  background-color: black;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  box-shadow: 2px 2px 5px var(--shadow-color);
+}
+
+.left-side{
+  width: 200px;
+  color: white;
+}
+
+.welcome-expression{
+  flex: 1;
+  font-family: var(--font-heading);
+  color: white;
+}
+
+.right-side{
+   width: 250px;
+   display: flex;
+   justify-content: space-between;
+   padding-right: 10px;
+}
+
+.button{
+  display: inline-block;
+  width: 100px;
+  padding: 1px 3px;
+  border-radius: 9px;
+  cursor: pointer;
+}
+
+.login{
+  background-color: var(--bg-color);
+  border: 1px solid black;
+  color: black;
+}
+
+.sign-up{
+  background-color: black;
+  border: 2px solid var(--bg-color);
+  color: white;
+}
