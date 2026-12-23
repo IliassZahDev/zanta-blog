@@ -1,0 +1,68 @@
+.profile-details{
+  margin-bottom: 2em;
+
+  .profile-info{
+    background-color: var(--bg-color);
+    padding: 1.5em;
+    border-radius: .5em;
+    box-shadow: 0 1em 1em 0 var(--shadow-color);
+
+    .profile-icon {
+      img {
+        border: 2px solid var(--text-primary);
+        border-radius: 50%;
+        width: 7em;
+
+        padding: 1em;
+
+        background-color: var(--bg-color);
+      }
+    }
+    .info{
+      align-self: stretch;
+      margin-left: 1.4em;
+      .username{
+        font-size: 1.5em;
+      }
+      ul {
+        gap: .8em;
+        align-items: start;
+        margin-top: .2em;
+
+        flex: 1;
+
+        li{
+          font-size: .9em;
+
+          .count{
+            margin-right: .2em;
+          }
+          .label{
+            color: var(--text-muted);
+          }
+        }
+      }
+      a{
+        display: block;
+        align-self: stretch;
+
+        button{
+          width: 100%;
+          font-size: 1.2em;
+          gap: .4em;
+
+          img {
+            width: .9em;
+          }
+        }
+      }
+    }
+  }
+}
+
+.blog {
+  .date{
+    margin: .6em 0 .4em 0;
+    font-size: .7em;
+  }
+}
