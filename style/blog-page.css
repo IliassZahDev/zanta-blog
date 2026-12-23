@@ -17,7 +17,6 @@ main {
       
       font-size: 1.4em;
       font-weight: 500;
-      white-space: nowrap;
       text-transform: capitalize;
     }
     .likes-list{
@@ -50,12 +49,16 @@ main {
       }
       &.shadow-top::before{
         content: '';
+
+        grid-column: 1 / -1;
+
         flex-shrink: 0;
         display: block;
+
         position: sticky;
         top: 0;
-        right: 0;
         left: 0;
+        width: 100%;
         height: 2em;
         margin-bottom: -2em;
 
@@ -95,6 +98,30 @@ main {
 
         color: var(--text-muted);
       }
+    }
+  }
+}
+
+@media (width <= 950px) {
+  main {
+    flex-direction: column;
+
+    .likes-list-container {
+      contain: content;
+      order: 2;
+
+      .likes-list {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        height: 50vh;
+      }
+    }
+  }
+}
+@media (width <= 450px) {
+  main {
+    .likes-list {
+      grid-template-columns: 1fr !important;
     }
   }
 }

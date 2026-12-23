@@ -40,3 +40,9 @@
   }
 
 }
+
+@media (width <= 950px) {
+  .blogs-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -59,6 +59,11 @@ a{
 .wrapper {
   padding: 0 10%;
 }
+@media (width <= 750px) {
+  .wrapper {
+    padding: 0 5%;
+  }
+}
 
 .highlighted {
   color: var(--blue-primary);
