@@ -2,7 +2,7 @@
 
 .middle-section{
   flex: 1;
-  padding: 0 20px;
+  padding: 0 20px 0 120px;
 }
 
 .search-bar{
@@ -17,11 +17,29 @@
 }
 
 .right-side{
-  width: 200px;
+  width: 300px;
   box-sizing: border-box;
   justify-content: flex-end;
+  align-items: center;
   gap: 20px;
   padding-right: 20px;
+}
+
+.create-blog{
+  padding: 5px 12px;
+  border: 2px solid var(--bg-color);
+  border-radius: 9px;
+  color: white;
+  font-family: var(--font-body);
+  font-size: 14px;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color var(--transition), color var(--transition);
+}
+
+.create-blog:hover{
+  background-color: var(--bg-color);
+  color: black;
 }
 
 .icon{
