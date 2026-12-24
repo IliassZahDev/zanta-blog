@@ -35,6 +35,14 @@ header{
   width: 200px;
   color: white;
   cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.logo{
+  height: 28px;
 }
 
 .welcome-expression{

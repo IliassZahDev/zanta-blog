@@ -1,0 +1,53 @@
+@import url("theme.css");
+
+.middle-section{
+  flex: 1;
+  padding: 0 20px;
+}
+
+.search-bar{
+  width: 100%;
+  max-width: 500px;
+  box-sizing: border-box;
+  padding: 8px 15px;
+  border: none;
+  border-radius: 9px;
+  font-family: var(--font-body);
+  font-size: 14px;
+}
+
+.right-side{
+  width: 200px;
+  box-sizing: border-box;
+  justify-content: flex-end;
+  gap: 20px;
+  padding-right: 20px;
+}
+
+.icon{
+  display: block;
+  width: 28px;
+  height: 28px;
+  cursor: pointer;
+}
+
+.notifications-icon-container{
+  position: relative;
+}
+
+.notifications-counter{
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 4px;
+  box-sizing: border-box;
+  border-radius: 9px;
+  background-color: var(--blue-primary);
+  color: white;
+  font-family: var(--font-body);
+  font-size: 11px;
+  line-height: 18px;
+  pointer-events: none;
+}
