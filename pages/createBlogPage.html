@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create a blog</title>
+    <link rel="stylesheet" href="../styles/index.css">
+    <link rel="stylesheet" href="../styles/blogsPage.css">
+    <link rel="stylesheet" href="../styles/createBlogPage.css">
+  </head>
+
+  <body>
+    <header>
+      <a href="blogsPage.html" style="text-decoration: none;">
+        <div class="left-side header-div">
+          <img src="../icons/logo-inverted.png" alt="Logo" class="logo">
+          ZANTA Blog
+        </div>
+      </a>
+
+      <div class="welcome-expression header-div">
+        Create your Blog Zanter!
+      </div>
+
+      <div class="right-side">
+        <div class="notifications-icon-container">
+          <img src="../icons/notifications.svg" alt="Notifications" class="notifications icon">
+          <div class="notifications-counter">3</div>
+        </div>
+
+        <img src="../icons/user.svg" alt="User" class="user icon">
+      </div>
+
+    </header>
+
+    <main>
+      <div class="blog-content-creation-container">
+        <div class="user-info">
+          <img src="../icons/user.svg" alt="User" class="user-info-icon">
+          <div class="username">ZAHER Iliass</div>
+        </div>
+
+        <form class="blog-content-form">
+          <label class="label" for="blog-title">Blog's title</label>
+          <input type="text" class="input-zone" id="blog-title" placeholder="Enter your blog's title">
+
+          <label class="label" for="blog-subject">Blog's subject</label>
+          <textarea class="blog-content-text" id="blog-subject" placeholder="Enter your blog's subject"></textarea>
+
+          <div class="blog-form-buttons">
+            <div class="blog-post-button button header-div">Post</div>
+
+            <a href="blogsPage.html">
+              <div class="blog-cancel-button button header-div">Cancel</div>
+            </a>
+          </div>
+        </form>
+      </div>
+    </main>
+
+    <footer>
+      &copy; 2026 ZANTA Blog - ZAHER Iliass and ZHAR Adam
+    </footer>
+
+  </body>
+</html>
