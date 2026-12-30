@@ -1,0 +1,127 @@
+main {
+  margin-top: 2em;
+  align-items: stretch !important;
+  gap: 1em;
+
+  .likes-list-container{
+    flex: 2;
+    padding: 1em 0;
+    border-radius: .4em;
+    background-color: var(--bg-color);
+    contain: size;
+    
+    .head{
+      padding: 0 1em;
+
+      color: var(--blue-primary);
+      
+      font-size: 1.4em;
+      font-weight: 500;
+      text-transform: capitalize;
+    }
+    .likes-list{
+      margin-top: 1em;
+      gap: .5em;
+      overflow-y: auto;
+
+      position: relative;
+
+      .like-info{
+        padding: 0 1em;
+        .profile-icon {
+          img {
+            border: 1px solid var(--text-primary);
+            border-radius: 50%;
+            width: 1.4em;
+
+            padding: .3em;
+          }
+        }
+        .info{
+        margin-left: .6em;
+          p{
+            color: var(--text-muted);
+            &.date{
+              font-size: .7em;
+            }
+          }
+        }
+      }
+      &.shadow-top::before{
+        content: '';
+
+        grid-column: 1 / -1;
+
+        flex-shrink: 0;
+        display: block;
+
+        position: sticky;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 2em;
+        margin-bottom: -2em;
+
+        background-image: linear-gradient(var(--shadow-color), transparent);
+        
+        pointer-events: none;
+        z-index: 0;
+      }
+    }
+
+  }
+
+  .blog {
+    background-color: var(--bg-color);
+    border-radius: .4em;
+    padding: 1em;
+    align-self: flex-start;
+    flex: 5;
+
+    .title {
+      color: var(--blue-primary);
+      font-size: 2.2em;
+    }
+
+    .content {
+      font-size: 1.05em;
+      line-height: 1.3em;
+      p{
+        white-space: pre-line;
+      }
+
+    }
+    
+    .foot {
+      .word-count {
+        font-size: .9em;
+
+        color: var(--text-muted);
+      }
+    }
+  }
+}
+
+@media (width <= 950px) {
+  main {
+    flex-direction: column;
+
+    .likes-list-container {
+      contain: content;
+      order: 2;
+
+      .likes-list {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        height: 50vh;
+      }
+    }
+  }
+}
+@media (width <= 450px) {
+  main {
+    .likes-list {
+      grid-template-columns: 1fr !important;
+    }
+  }
+}

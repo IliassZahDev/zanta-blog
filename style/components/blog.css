@@ -1,0 +1,58 @@
+.blog{
+  position: relative;
+
+  .head {
+    .profile-icon {
+      img {
+        border: 2px solid var(--text-primary);
+        border-radius: 50%;
+        width: 1.6em;
+
+        padding: .3em;
+      }
+    }
+    .info{
+      margin-left: .4em;
+      p{
+        color: var(--text-muted);
+        &.date{
+          font-size: .8em;
+        }
+      }
+    }
+  }
+
+  .title{
+    font-size: 1.6em;
+    font-weight: 500;
+    text-transform: capitalize;
+
+    margin: .2em 0;
+  }
+
+  .content {
+    border: 1px solid var(--border-color);
+    border-radius: .5em;
+
+    padding: .6em;
+  }
+
+  .foot {
+    justify-content: space-between;
+
+    margin-top: .6em;
+
+    .likes{
+      img{
+        width: 1.3em;
+        cursor: pointer;
+      }
+      .count{
+        white-space: nowrap;
+
+        color: var(--text-muted);
+        font-size: .8em;
+      }
+    }
+  }
+}
