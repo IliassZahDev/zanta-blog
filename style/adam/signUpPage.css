@@ -1,0 +1,78 @@
+@import url("theme.css");
+
+header{
+  z-index: 1;
+}
+
+main{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 50px;
+  padding: 30px 0;
+  box-sizing: border-box;
+}
+
+.container{
+  width: 764px;
+  max-width: 100%;
+  box-sizing: border-box;
+  border: 2px solid black;
+  padding: 20px 30px;
+  border-radius: 9px;
+}
+
+.welcome-new-expression{
+  font-family: var(--font-brand);
+  font-size: 45px;
+}
+
+.input-container{
+  margin: 20px 5px;
+}
+
+.input-row{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px 15px;
+  margin: 20px 0;
+}
+
+.input-row .input-container{
+  flex: 1 1 180px;
+  margin: 0 5px;
+}
+
+.input-row .birthday{
+  flex: 0 1 140px;
+}
+
+.label{
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+.input-zone{
+  padding: 10px 5px;
+  font-family: var(--font-body);
+  font-size: 12px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.container .access-button{
+  display: block;
+  margin: 0 5px 0 auto;
+  background-color: black;
+  color: white;
+  transition: background-color var(--transition), color var(--transition);
+}
+
+.container .access-button:hover{
+  background-color: var(--bg-color);
+  color: black;
+}
+
+
