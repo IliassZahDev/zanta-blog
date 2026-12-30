@@ -45,6 +45,10 @@ a{
   text-decoration: none;
 }
 
+main {
+  margin-top: 4em;
+}
+
 /* Reusable classes */
 
 .flex-item{

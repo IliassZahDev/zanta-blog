@@ -15,9 +15,42 @@
   <link rel="stylesheet" href="../style/components/blog-grid.css">
   <link rel="stylesheet" href="../style/pages/profile-page.css">
 
+  <!-- Adam styles -->
+  <link rel="stylesheet" href="../style/adam/index.css">
+  <link rel="stylesheet" href="../style/adam/blogsPage.css">
+
   <title>Iliass</title>
 </head>
 <body>
+  
+  <header>
+    <a href="home.html" style="text-decoration: none;">
+      <div class="left-side header-div">
+        <img src="../assets/icons/logo-inverted.png" alt="Logo" class="logo">
+        ZANTA Blog
+      </div>
+    </a>
+
+    <div class="middle-section">
+      <input type="search" class="search-bar" placeholder="Search by a word or an owner's name">
+    </div>
+
+    <div class="right-side">
+      <a href="createBlogPage.html">
+        <div class="create-blog">+ Create a blog</div>
+      </a>
+
+      <div class="notifications-icon-container">
+        <img src="../assets/icons/notifications.svg" alt="Notifications" class="notifications icon">
+        <div class="notifications-counter">3</div>
+      </div>
+
+      <a href="./profile.html">
+        <img src="../assets/icons/user-fill.svg" alt="User" class="user icon">
+      </a>
+    </div>
+
+  </header>
 
   <div class="wrapper">
   <main>
@@ -33,7 +66,7 @@
             <li><span class="highlighted count">5</span><span class="label">blogs</span></li>
             <li><span class="highlighted count">820</span><span class="label">total likes</span></li>
           </ul>
-          <a href="#">
+          <a href="createBlogPage.html">
             <button class="main-btn flex-item">
               <img src="../assets/icons/plus.svg" alt="+">
               Create a Blog
@@ -43,9 +76,8 @@
       </div>
 
     </div>
-
     
-    <main class="blogs-grid">
+    <div class="blogs-grid">
       <article class="blog">
         <div class="title">The Future of Web Development</div>
         <div class="content">
@@ -174,10 +206,12 @@
       </article>
     </main>
 
-  </main>
   </div>
-    
-  
+  </div>
+
+  <footer>
+    &copy; 2026 ZANTA Blog - ZAHER Iliass and ZHAR Adam
+  </footer>
   
 </body>
 </html>

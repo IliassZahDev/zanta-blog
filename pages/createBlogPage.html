@@ -14,11 +14,15 @@
     <link rel="stylesheet" href="../style/adam/index.css">
     <link rel="stylesheet" href="../style/adam/blogsPage.css">
     <link rel="stylesheet" href="../style/adam/createBlogPage.css">
+    
+    <!-- Iliass style -->
+    <link rel="stylesheet" href="../style/index.css">
+    <link rel="stylesheet" href="../style/pages/profile-page.css">
   </head>
 
   <body>
     <header>
-      <a href="blogsPage.html" style="text-decoration: none;">
+      <a href="home.html" style="text-decoration: none;">
         <div class="left-side header-div">
           <img src="../assets/icons/logo-inverted.png" alt="Logo" class="logo">
           ZANTA Blog
@@ -35,12 +39,36 @@
           <div class="notifications-counter">3</div>
         </div>
 
-        <img src="../assets/icons/user-fill.svg" alt="User" class="user icon">
+        <a href="./profile.html">
+          <img src="../assets/icons/user-fill.svg" alt="User" class="user icon">
+        </a>
       </div>
 
     </header>
 
+
+    <div class="wrapper">
     <main>
+      <div class="profile-details flex-item flex-col">
+        <div class="profile-info flex-item">
+          <div class="profile-icon">
+              <img src="../assets/icons/user.svg" alt="user">
+          </div>
+          <div class="info flex-col">
+            <p class="username">Zaher Iliass</p>
+            <ul class="flex-item statistics">
+              <li><span class="highlighted count">5</span><span class="label">blogs</span></li>
+              <li><span class="highlighted count">820</span><span class="label">total likes</span></li>
+            </ul>
+            <a href="createBlogPage.html">
+              <button class="main-btn flex-item">
+                <img src="../assets/icons/plus.svg" alt="+">
+                Create a Blog
+              </button>
+            </a>
+          </div>
+        </div>
+      </div>
       <div class="blog-content-creation-container">
         <div class="user-info">
           <img src="../assets/icons/user-fill.svg" alt="User" class="user-info-icon">
@@ -64,6 +92,8 @@
         </form>
       </div>
     </main>
+
+    </div>
 
     <footer>
       &copy; 2026 ZANTA Blog - ZAHER Iliass and ZHAR Adam
